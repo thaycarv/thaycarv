@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thaycc)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thaycarv)
 [![Google AI](https://img.shields.io/badge/Google-AI%20Specialization-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/SRH9G8FLAUMM)
-[![Localização](https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Florian%C3%B3polis%20--%20SC-2e7d32?style=for-the-badge&logo=google-maps&logoColor=white)](#)
+![Localização](https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Florian%C3%B3polis%20--%20SC-2e7d32?style=for-the-badge&logo=google-maps&logoColor=white)
 
 </div>
 
